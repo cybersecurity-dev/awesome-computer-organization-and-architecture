@@ -75,7 +75,49 @@ flowchart TB
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+gantt
+    title Computer Organization and Architecture - 24-Week Lecture Plan
+    dateFormat YYYY-MM-DD
+    axisFormat Week %W
+    tickInterval 1week
 
+    section Foundations
+    W01 - Introduction to Computer Systems       :w01, 2027-02-01, 7d
+    W02 - Number Systems and Data Representation  :w02, after w01, 7d
+    W03 - Boolean Algebra and Logic Gates         :w03, after w02, 7d
+    W04 - Combinational Logic Circuits            :w04, after w03, 7d
+
+    section Digital Systems
+    W05 - Sequential Logic and FSM                :w05, after w04, 7d
+    W06 - Registers and Datapaths                 :w06, after w05, 7d
+    W07 - Instruction Set Architecture            :w07, after w06, 7d
+    W08 - Assembly and Addressing Modes           :w08, after w07, 7d
+
+    section Processor Architecture
+    W09 - CPU Datapath and Control Unit           :w09, after w08, 7d
+    W10 - Instruction Execution Cycle             :w10, after w09, 7d
+    W11 - Pipelining and Hazards                  :w11, after w10, 7d
+    W12 - Branch Prediction and Superscalar CPU   :w12, after w11, 7d
+
+    section Memory Systems
+    W13 - Memory Hierarchy                        :w13, after w12, 7d
+    W14 - Cache Organization                      :w14, after w13, 7d
+    W15 - Virtual Memory and TLB                  :w15, after w14, 7d
+    W16 - Storage Systems                         :w16, after w15, 7d
+
+    section System Integration
+    W17 - Input and Output Systems                :w17, after w16, 7d
+    W18 - Interrupts and DMA                      :w18, after w17, 7d
+    W19 - Buses and Interconnects                 :w19, after w18, 7d
+    W20 - Multicore Architecture                  :w20, after w19, 7d
+
+    section Advanced Topics
+    W21 - Parallelism and Cache Coherence         :w21, after w20, 7d
+    W22 - Performance and Amdahl's Law            :w22, after w21, 7d
+    W23 - Hardware Security and Side Channels     :w23, after w22, 7d
+    W24 - GPUs, Accelerators and Final Review     :w24, after w23, 7d
+```
 
 ## 📖 Contents
 - [My Other Awesome Lists](#my-other-awesome-lists)
